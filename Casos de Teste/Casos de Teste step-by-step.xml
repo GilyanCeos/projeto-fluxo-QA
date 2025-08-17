@@ -1,0 +1,199 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<project>
+    <projectId>10002</projectId>
+    <projectKey>AEC</projectKey>
+    <exportDate>2025-08-16 23:50:30 UTC</exportDate>
+    <folders>
+        <folder fullPath="Busca de Produtos" index="1"/>
+        <folder fullPath="Login" index="0"/>
+    </folders>
+    <testCases>
+        <testCase id="255210005" key="AEC-T2">
+            <attachments/>
+            <confluencePageLinks/>
+            <createdBy>Gilyan Ceos</createdBy>
+            <createdOn>2025-08-16 18:38:27 UTC</createdOn>
+            <customFields/>
+            <folder><![CDATA[Login]]></folder>
+            <issues/>
+            <labels/>
+            <name><![CDATA[Cadastro de conta]]></name>
+            <objective><![CDATA[<p id="isPasted">Como <em>novo cliente</em>, quero <em>criar uma conta usando e-mail ou login social</em> para <em>acompanhar meus pedidos e salvar meus dados para compras futuras</em>.</p>]]></objective>
+            <owner>712020:4d5f85ff-70f2-4fa4-b012-c8abd4d380ab</owner>
+            <precondition><![CDATA[<p style="margin-bottom: 0.1in;line-height: 115.0%;background: transparent;" id="isPasted">Acessar p&aacute;gina de cadastro; navegador limpo.</p>]]></precondition>
+            <priority><![CDATA[Normal]]></priority>
+            <status><![CDATA[Draft]]></status>
+            <parameters/>
+            <testDataWrapper/>
+            <testScript type="steps">
+                <steps>
+                    <step index="0">
+                        <customFields/>
+                        <description><![CDATA[Abrir p&aacute;gina Inicial]]></description>
+                        <expectedResult><![CDATA[Ter boa localiza&ccedil;&atilde;o de atalhos funcionais para as a&ccedil;&otilde;es login e cadastro]]></expectedResult>
+                    </step>
+                    <step index="1">
+                        <customFields/>
+                        <description><![CDATA[Inserir e-mail e senha v&aacute;lidos]]></description>
+                        <expectedResult><![CDATA[Login com sucesso!]]></expectedResult>
+                    </step>
+                    <step index="2">
+                        <customFields/>
+                        <description><![CDATA[Tentar cadastro via login social (Google/Facebook).]]></description>
+                        <expectedResult><![CDATA[Atalhos funcionais para iniciar a a&ccedil;&atilde;o]]></expectedResult>
+                    </step>
+                    <step index="3">
+                        <customFields/>
+                        <description><![CDATA[Confirmar e-mail recebido.]]></description>
+                        <expectedResult><![CDATA[Cadastro realizado com sucesso, e-mail de confirma&ccedil;&atilde;o enviado.]]></expectedResult>
+                    </step>
+                </steps>
+            </testScript>
+        </testCase>
+        <testCase id="255218943" key="AEC-T3">
+            <attachments/>
+            <confluencePageLinks/>
+            <createdBy>Gilyan Ceos</createdBy>
+            <createdOn>2025-08-16 20:57:06 UTC</createdOn>
+            <customFields/>
+            <folder><![CDATA[Login]]></folder>
+            <issues/>
+            <labels/>
+            <name><![CDATA[Atualização de Dados]]></name>
+            <objective><![CDATA[<p id="isPasted">Como <em>novo cliente</em>, quero <em>editar minha conta&nbsp;</em>para <em>atualizar minhas informa&ccedil;&otilde;es pessoais para compras futuras</em>.</p>]]></objective>
+            <owner>712020:4d5f85ff-70f2-4fa4-b012-c8abd4d380ab</owner>
+            <precondition><![CDATA[Usu&aacute;rio cadastrado e logado.]]></precondition>
+            <priority><![CDATA[Normal]]></priority>
+            <status><![CDATA[Draft]]></status>
+            <parameters/>
+            <testDataWrapper/>
+            <testScript type="steps">
+                <steps>
+                    <step index="0">
+                        <customFields/>
+                        <description><![CDATA[Acessar painel de perfil]]></description>
+                        <expectedResult><![CDATA[Acessar uma p&aacute;gina de perfil onde possa editar informa&ccedil;&otilde;es relevantes ao ato de compras na aplica&ccedil;&atilde;o.]]></expectedResult>
+                    </step>
+                    <step index="1">
+                        <customFields/>
+                        <description><![CDATA[Editar nome, endere&ccedil;o, telefone.]]></description>
+                        <expectedResult><![CDATA[Ter liberdade de alterar esses dados]]></expectedResult>
+                    </step>
+                    <step index="2">
+                        <customFields/>
+                        <expectedResult><![CDATA[Bot&atilde;o de a&ccedil;&atilde;o que permita atualizar as informa&ccedil;&otilde;es na data base da aplica&ccedil;&atilde;o]]></expectedResult>
+                    </step>
+                    <step index="3">
+                        <customFields/>
+                        <description><![CDATA[Conferir e-mail de confirma&ccedil;&atilde;o]]></description>
+                        <expectedResult><![CDATA[Receber e-mail de confirma&ccedil;&atilde;o das altera&ccedil;&otilde;es realizadas no perfil.]]></expectedResult>
+                    </step>
+                </steps>
+            </testScript>
+        </testCase>
+        <testCase id="255220012" key="AEC-T4">
+            <attachments/>
+            <confluencePageLinks/>
+            <createdBy>Gilyan Ceos</createdBy>
+            <createdOn>2025-08-16 21:22:24 UTC</createdOn>
+            <customFields/>
+            <folder><![CDATA[Busca de Produtos]]></folder>
+            <issues/>
+            <labels/>
+            <name><![CDATA[Busca por nome com autocomplete + filtros + ordenação ]]></name>
+            <objective><![CDATA[Validar que a busca encontra produtos relevantes e que filtros/ordena&ccedil;&atilde;o funcionam.]]></objective>
+            <owner>712020:4d5f85ff-70f2-4fa4-b012-c8abd4d380ab</owner>
+            <precondition><![CDATA[Cat&aacute;logo publicado; ao menos 1 produto que contenha &ldquo;Chanel&rdquo; no nome; &iacute;ndice de busca atualizado.]]></precondition>
+            <priority><![CDATA[Normal]]></priority>
+            <status><![CDATA[Draft]]></status>
+            <parameters/>
+            <testDataWrapper/>
+            <testScript type="steps">
+                <steps>
+                    <step index="0">
+                        <customFields/>
+                        <description><![CDATA[Acessar a p&aacute;gina inicial]]></description>
+                        <expectedResult><![CDATA[Campo de busca vis&iacute;vel e ativo]]></expectedResult>
+                    </step>
+                    <step index="1">
+                        <customFields/>
+                        <description><![CDATA[Digitar &quot;T-Shirt&quot;]]></description>
+                        <expectedResult><![CDATA[Autocomplete sugere termos e produtos relacionados; n&atilde;o h&aacute; erro de acento/mai&uacute;sculas.]]></expectedResult>
+                        <testData><![CDATA[termo &ldquo;Chanel&rdquo;; filtro Marca=&ldquo;Chanel&rdquo;;]]></testData>
+                    </step>
+                    <step index="2">
+                        <customFields/>
+                        <description><![CDATA[Pressionar Enter]]></description>
+                        <expectedResult><![CDATA[P&aacute;gina de resultados carrega itens com &quot;Chanel&quot; no t&iacute;tulo/descri&ccedil;&atilde;o.]]></expectedResult>
+                    </step>
+                    <step index="3">
+                        <customFields/>
+                        <description><![CDATA[Aplicar filtro Marca=Chanel]]></description>
+                        <expectedResult><![CDATA[Lista mostrando somente itens da marca &quot;Chanel&quot;]]></expectedResult>
+                        <testData><![CDATA[filtro Marca=&ldquo;Chanel&quot;]]></testData>
+                    </step>
+                    <step index="4">
+                        <customFields/>
+                        <description><![CDATA[Aplicar Filtro Pre&ccedil;o=R$200-R$800]]></description>
+                        <expectedResult><![CDATA[Itens exibidos est&atilde;o dentro da faixa escolhida]]></expectedResult>
+                        <testData><![CDATA[Pre&ccedil;o=&ldquo;R$200&ndash;R$800&rdquo;]]></testData>
+                    </step>
+                    <step index="5">
+                        <customFields/>
+                        <description><![CDATA[Selecionar Ordena&ccedil;&atilde;o=MenorPre&ccedil;o]]></description>
+                        <expectedResult><![CDATA[Resultados ordenados por pre&ccedil;o em forma crescente]]></expectedResult>
+                        <testData><![CDATA[Ordena&ccedil;&atilde;o=&ldquo;Menor pre&ccedil;o&rdquo;.]]></testData>
+                    </step>
+                    <step index="6">
+                        <customFields/>
+                        <description><![CDATA[Abrir produto da lista]]></description>
+                        <expectedResult><![CDATA[P&aacute;gina o produto carrega com imagens, descri&ccedil;&atilde;o e pre&ccedil;o consistentes com a listagem]]></expectedResult>
+                    </step>
+                </steps>
+            </testScript>
+        </testCase>
+        <testCase id="255220792" key="AEC-T5">
+            <attachments/>
+            <confluencePageLinks/>
+            <createdBy>Gilyan Ceos</createdBy>
+            <createdOn>2025-08-16 21:33:15 UTC</createdOn>
+            <customFields/>
+            <folder><![CDATA[Busca de Produtos]]></folder>
+            <issues/>
+            <labels/>
+            <name><![CDATA[Busca por termo inexistente com mensagem de “nenhum resultado”]]></name>
+            <objective><![CDATA[Garantir feedback adequado quando n&atilde;o h&aacute; resultados.]]></objective>
+            <owner>712020:4d5f85ff-70f2-4fa4-b012-c8abd4d380ab</owner>
+            <precondition><![CDATA[Cat&aacute;logo publicado.]]></precondition>
+            <priority><![CDATA[Normal]]></priority>
+            <status><![CDATA[Draft]]></status>
+            <parameters/>
+            <testDataWrapper/>
+            <testScript type="steps">
+                <steps>
+                    <step index="0">
+                        <customFields/>
+                        <description><![CDATA[Acessar p&aacute;gina de busca]]></description>
+                        <expectedResult><![CDATA[Campo de busca vis&iacute;vel]]></expectedResult>
+                    </step>
+                    <step index="1">
+                        <customFields/>
+                        <description><![CDATA[Digitar &quot;iteminexistentexyz&quot; e confirmar]]></description>
+                        <expectedResult><![CDATA[P&aacute;gina de resultados exibe 0 itens]]></expectedResult>
+                        <testData><![CDATA[termo &quot;iteminexistentexyz&quot;]]></testData>
+                    </step>
+                    <step index="2">
+                        <customFields/>
+                        <description><![CDATA[Verificar mensagens/a&ccedil;&otilde;es sugeridas]]></description>
+                        <expectedResult><![CDATA[Mensagem clara &ldquo;Nenhum resultado encontrado&rdquo; + sugest&otilde;es (corrigir termo, limpar filtros) e/ou produtos recomendados.]]></expectedResult>
+                    </step>
+                    <step index="3">
+                        <customFields/>
+                        <description><![CDATA[Limpar termo/filtros pela UI]]></description>
+                        <expectedResult><![CDATA[Busca 'reseta' e volta ao estado inicial]]></expectedResult>
+                    </step>
+                </steps>
+            </testScript>
+        </testCase>
+    </testCases>
+</project>
